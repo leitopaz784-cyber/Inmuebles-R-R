@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin - R R Bienes Inmuebles</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<style>
+  .admin-wrapper {
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 0 20px;
+  }
+  .admin-login, .admin-panel {
+    background: var(--blanco);
+    padding: 32px;
+    border-radius: var(--radius-xl);
+    box-shadow: var(--sombra-suave);
+  }
+  .admin-login h2, .admin-panel h2 {
+    color: var(--primario);
+    margin-top: 0;
+    margin-bottom: 8px;
+  }
+  .admin-login p, .admin-panel p {
+    color: var(--texto-suave);
+    margin-bottom: 24px;
+  }
+  #btn-logout-admin {
+    background: var(--texto-suave);
+    color: #fff;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  #btn-logout-admin:hover {
+    background: var(--texto);
+  }
+</style>
+</head>
+<body>
+
+<div class="admin-wrapper">
+
+  <!-- Pantalla de login -->
+  <div class="admin-login" id="admin-login">
+    <h2>🔐 Acceso de Administrador</h2>
+    <p>Ingresa la contraseña para administrar el catálogo de inmuebles de <strong>R R Bienes Inmuebles</strong>.</p>
+    <div class="campo">
+      <label for="admin-password">Contraseña</label>
+      <input type="password" id="admin-password" placeholder="••••••••">
+    </div>
+    <button id="btn-login-admin" class="btn-primary">Ingresar</button>
+    <p id="error-login" style="color:red; margin-top:10px; display:none;">Contraseña incorrecta. Intenta nuevamente.</p>
+  </div>
+
+  <!-- Panel de administración (oculto hasta hacer login) -->
+  <div class="admin-panel" id="admin-panel" style="display:none;">
+    <button id="btn-logout-admin">Cerrar sesión</button>
+    <a href="index.html" class="btn-publico" style="background:var(--primario); color:#fff; padding:10px 18px; border-radius:8px; font-weight:600; text-decoration:none; display:inline-block; margin-bottom:16px;">🏠 Ver sitio público</a>
+    <h2>⚙️ Panel de Administración</h2>
+    <p>Agrega, edita o elimina inmuebles. Los cambios se reflejan automáticamente en la página pública (<em>index.html</em>).</p>
+
+    <form id="form-admin">
+      <input type="hidden" id="admin-index" value="">
+
+      <div class="campo">
+        <label for="admin-tipo">Tipo de operación</label>
+        <select id="admin-tipo">
+          <option value="renta">En alquiler (Renta)</option>
+          <option value="venta">En venta</option>
+          <option value="anticreto">Anticrético</option>
+        </select>
+      </div>
+
+      <div class="campo">
+        <label for="admin-titulo">Título de la propiedad</label>
+        <input type="text" id="admin-titulo" placeholder="Ej: Casa en alquiler - Montero" required>
+      </div>
+
+      <div class="campo">
+        <label for="admin-precio">Precio</label>
+        <input type="text" id="admin-precio" placeholder="Ej: Bs 1.500 o Bs 800.000" required>
+      </div>
+
+      <div class="campo">
+        <label for="admin-detalles">Detalles y descripción</label>
+        <textarea id="admin-detalles" rows="4" placeholder="Describe la ubicación, ambientes, comodidades..." required></textarea>
+      </div>
+
+      <div class="campo">
+        <label for="admin-extras">Extras (comisión, garantía, etc.)</label>
+        <input type="text" id="admin-extras" placeholder="Ej: Garantía: Bs 1.500 · Comisión: Bs 1.500">
+      </div>
+
+      <div class="campo">
+        <label for="admin-imagen">URL o ruta de la imagen</label>
+        <input type="text" id="admin-imagen" placeholder="Ej: img/nueva-casa.jpg" required>
+      </div>
+
+      <button type="submit" class="btn-primary">Guardar propiedad</button>
+      <button type="button" id="btn-limpiar-admin" class="btn-secundario" style="margin-left:10px;">Limpiar formulario</button>
+    </form>
+
+    <hr>
+
+    <h3>Propiedades registradas</h3>
+    <div id="lista-admin"></div>
+  </div>
+
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>

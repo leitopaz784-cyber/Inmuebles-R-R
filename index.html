@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>R R Bienes Inmuebles - Casas, Locales y Anticrético</title>
+<meta name="description" content="R R Bienes Inmuebles: casas, locales y opciones en anticrético en Montero y Guabirá. Conectado a nuestro catálogo de WhatsApp Business.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar" id="navbar">
+  <div class="container nav-inner">
+    <a href="#" class="logo"><img src="774178761_122309342816234975_6086368100909893758_n.jpg" alt="R R Bienes Inmuebles"></a>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#inicio">Inicio</a></li>
+      <li><a href="#propiedades">Propiedades</a></li>
+      <li><a href="#nosotros">Nosotros</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+    <a href="admin.html" class="btn-admin">Panel Admin</a>
+    <a href="https://wa.me/59163607712?text=Hola,%20me%20interesa%20ver%20el%20cat%C3%A1logo%20completo%20de%20propiedades" class="btn-whatsapp" target="_blank">WhatsApp</a>
+    <button class="nav-toggle" id="nav-toggle">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- Hero -->
+<section class="hero" id="inicio">
+  <div class="hero-content">
+    <h1>Tu próximo inmueble <span class="highlight">está aquí</span></h1>
+    <p>Casas en alquiler, locales comerciales y opciones con <strong>anticrético</strong> en Montero y Guabirá. Publicado directamente desde nuestro catálogo de WhatsApp Business de R R Bienes Inmuebles.</p>
+    <div class="hero-actions">
+      <a href="#propiedades" class="btn-primary">Ver propiedades disponibles</a>
+      <a href="https://wa.me/59163607712?text=Hola,%20quiero%20ver%20el%20cat%C3%A1logo%20completo" class="btn-whatsapp" target="_blank">Catálogo por WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<!-- Buscador y filtros -->
+<section class="buscador">
+  <div class="container">
+    <h2>Busca tu inmueble</h2>
+    <p class="subtitulo">Filtra por tipo de operación, precio o busca por palabras clave.</p>
+    <div class="filtros">
+      <select id="filtro-tipo">
+        <option value="todos">Todos los tipos</option>
+        <option value="renta">En alquiler (Renta)</option>
+        <option value="venta">En venta</option>
+        <option value="anticreto">Anticrético</option>
+      </select>
+      <select id="filtro-precio">
+        <option value="todos">Cualquier precio</option>
+        <option value="menor">Menos de Bs 2.000.000</option>
+        <option value="mayor">Más de Bs 2.000.000</option>
+      </select>
+      <input type="text" id="buscador-texto" placeholder="Buscar por ubicación o descripción...">
+    </div>
+  </div>
+</section>
+
+<!-- Propiedades -->
+<section class="seccion seccion-fondo" id="propiedades">
+  <div class="container">
+    <div class="section-header">
+      <h2>Inmuebles Disponibles</h2>
+      <p>Explora nuestro catálogo actual. Haz clic en cualquier tarjeta para ver más fotos y detalles.</p>
+    </div>
+    <div class="grid" id="grid-propiedades">
+      <!-- Las propiedades se inyectan aquí desde js/script.js -->
+    </div>
+  </div>
+</section>
+
+<!-- Nosotros -->
+<section class="seccion seccion-blanca" id="nosotros">
+  <div class="container nosotros-grid">
+    <div>
+      <h2>Sobre R R Bienes Inmuebles</h2>
+      <p>Somos una inmobiliaria comprometida con ayudarte a encontrar el hogar o local comercial ideal. Trabajamos con transparencia, seriedad y las mejores opciones de alquiler, venta y anticrético en la región.</p>
+      <ul class="beneficios">
+        <li><span>✓</span>Catálogo actualizado desde WhatsApp Business</li>
+        <li><span>✓</span>Opciones de anticrético con pago inicial</li>
+        <li><span>✓</span>Asesoría personalizada en cada visita</li>
+        <li><span>✓</span>Propiedades en Montero y Guabirá</li>
+      </ul>
+    </div>
+    <div class="placeholder-img">Fotos de la inmobiliaria próximamente</div>
+  </div>
+</section>
+
+<!-- Contacto -->
+<section class="seccion seccion-fondo" id="contacto">
+  <div class="container contacto-grid">
+    <div>
+      <h2>Contáctanos</h2>
+      <p>¿Tienes alguna consulta sobre una propiedad? Completa el formulario y te escribiremos por WhatsApp.</p>
+      <form id="form-contacto">
+        <div class="campo">
+          <label for="nombre">Tu nombre</label>
+          <input type="text" id="nombre" placeholder="Juan Pérez" required>
+        </div>
+        <div class="campo">
+          <label for="interes">¿Qué propiedad te interesa?</label>
+          <input type="text" id="interes" placeholder="Ej: Casa en alquiler Montero" required>
+        </div>
+        <div class="campo">
+          <label for="telefono">Tu WhatsApp</label>
+          <input type="tel" id="telefono" placeholder="5917XXXXXXX" required>
+        </div>
+        <button type="submit" class="btn-primary">Enviar por WhatsApp</button>
+      </form>
+    </div>
+    <div class="contacto-info">
+      <h3>Información de contacto</h3>
+      <p>📞 <strong>WhatsApp (principal):</strong> 59163607712</p>
+      <p>📞 <strong>WhatsApp (secundario):</strong> 59178436269</p>
+      <p>📍 <strong>Ubicación:</strong> Montero, Santa Cruz, Bolivia</p>
+      <p>💬 Escríbenos directamente para ver el catálogo completo con fotos y videos.</p>
+      <div class="redes">
+        <a href="https://wa.me/59163607712" target="_blank">WhatsApp Business</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container footer-grid">
+    <div class="footer-col">
+      <div class="footer-logo"><img src="774178761_122309342816234975_6086368100909893758_n.jpg" alt="R R Bienes Inmuebles"></div>
+      <p>Casas, locales y anticrético en Montero y Guabirá.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Enlaces rápidos</h4>
+      <a href="#propiedades">Propiedades en alquiler</a><br>
+      <a href="#propiedades">Locales comerciales</a><br>
+      <a href="#propiedades">Opciones con anticrético</a><br>
+      <a href="#contacto">Contacto</a>
+    </div>
+    <div class="footer-col">
+      <h4>Contacto directo</h4>
+      <a href="https://wa.me/59163607712" target="_blank">WhatsApp principal: 59163607712</a><br>
+      <a href="https://wa.me/59178436269" target="_blank">WhatsApp secundario: 59178436269</a><br>
+      <p>Montero, Santa Cruz, Bolivia</p>
+    </div>
+  </div>
+  <p class="copy">&copy; 2026 R R Bienes Inmuebles. Conectado con WhatsApp Business.</p>
+</footer>
+
+<!-- Botón flotante WhatsApp -->
+<a href="https://wa.me/59163607712?text=Hola,%20me%20interesa%20ver%20el%20cat%C3%A1logo%20de%20propiedades" class="whatsapp-float" id="btn-watsapp-flotante" target="_blank">💬</a>
+
+<!-- Modal de fotos -->
+<div class="modal" id="modal-fotos">
+  <div class="modal-contenido">
+    <span class="cerrar-modal" id="cerrar-modal">&times;</span>
+    <button class="nav-btn prev" id="btn-prev">&#10094;</button>
+    <img src="" id="modal-img" alt="">
+    <button class="nav-btn next" id="btn-next">&#10095;</button>
+    <div class="modal-info">
+      <h3 id="modal-titulo">Título</h3>
+      <p id="modal-precio">Precio</p>
+      <p id="modal-detalles">Detalles</p>
+      <a href="#" class="btn-whatsapp" style="margin-top: 16px; display: inline-block;">Consultar por WhatsApp</a>
+    </div>
+    <div class="modal-miniaturas" id="modal-miniaturas"></div>
+  </div>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
