@@ -68,9 +68,9 @@ const PROPIEDADES_POR_DEFECTO = [
       'patio-casa-alquiler.jpg',
       'casa-alquiler.jpg',
       'casa-alquiler-1.jpg',
-      'casa-alquiler-2.jpg',
-      'casa-alquiler-3.jpg',
-      'casa-alquiler-4.jpg'
+      'casa-alquiler -2.jpg',
+      'casa-alquiler -3.jpg',
+      'casa-alquiler -4.jpg'
     ],
     categoria: 'renta',
   },
