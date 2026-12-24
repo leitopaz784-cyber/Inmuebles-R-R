@@ -44,7 +44,7 @@ const PROPIEDADES_POR_DEFECTO = [
     detalles: 'A pocos pasos de la calle Pastor Díaz · Zona céntrica · Dormitorio mediano (3 x 4) · Baño privado · Incluye luz, agua y WiFi',
     extras: 'Garantía: Bs 850 (se puede programar a pagos) · Comisión inmobiliaria: Bs 850',
     imagen: 'cuartos-amoblados.jpg',
-    galeria: ['cuartos-amoblados.jpg', 'img/cuartos-amoblados-2.jpg'],
+    galeria: ['cuartos-amoblados.jpg', 'cuartos-amoblados-2.jpg'],
     categoria: 'renta',
   },
   {
@@ -54,7 +54,7 @@ const PROPIEDADES_POR_DEFECTO = [
     detalles: 'A 1 cuadra del pavimento · A 3 cuadras del colegio · A 2 cuadras del centro de salud · Terreno de 560 m² · 120 m² construidos · 3 dormitorios · Cocina comedor con mesones · Galería muy amplia · 2 Baños · Garaje para 4 vehículos',
     extras: 'Precio avalúo: 130.000 USD · Precio venta (plata en mano): 800.000 Bs',
     imagen: 'casa-venta.jpg',
-    galeria: ['casa-venta.jpg', 'img/casa-venta-2.jpg', 'img/casa-venta-3.jpg', 'img/casa-venta-4.jpg', 'img/casa-venta-5.jpg', 'img/casa-venta-6.jpg', 'img/casa-venta-7.jpg'],
+    galeria: ['casa-venta.jpg', 'casa-venta-2.jpg', 'casa-venta-3.jpg', 'casa-venta-4.jpg', 'casa-venta-5.jpg', 'casa-venta-6.jpg', 'casa-venta-7.jpg'],
     categoria: 'venta',
   },
   {
